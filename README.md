@@ -54,32 +54,6 @@ It showcases the practical application of the **Peltier (thermoelectric) effect*
 
 ---
 
-## 📸 Gallery
-
-<div align="center">
-
-<table>
-  <tr>
-    <td align="center" width="33%">
-      <img src="images/Img_1.jpg" width="220" style="border-radius:10px"/>
-      <br/><sub><b>🔍 Front View</b></sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="images/Img_2.jpg" width="220" style="border-radius:10px"/>
-      <br/><sub><b>↔️ Side View</b></sub>
-    </td>
-    <td align="center" width="33%">
-      <img src="images/Img_3.jpg" width="220" style="border-radius:10px"/>
-      <br/><sub><b>🔬 Close-up View</b></sub>
-    </td>
-  </tr>
-</table>
-
-> 💦 Water droplets visibly forming on the heatsink fins — **proof it works!**
-
-</div>
-
----
 
 ## ⚙️ How It Works
 
