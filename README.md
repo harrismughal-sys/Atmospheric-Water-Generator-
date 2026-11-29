@@ -16,10 +16,8 @@
 <!-- AWARD BLOCK -->
 <div align="center">
 
-### 🏆 Sustainability Innovation Award
-**STMU Sustainability Competition 2024**
-Organized by Shifa Tameer-e-Millat University, Islamabad
-📅 2024
+Organized by Green Inernational University, Lahore
+📅 2026
 
 </div>
 
@@ -221,6 +219,7 @@ atmospheric-water-generator/
 - 🔗 [Thermoelectric / Peltier Effect — Wikipedia](https://en.wikipedia.org/wiki/Thermoelectric_effect)
 - 🔗 [Atmospheric Water Generation — Wikipedia](https://en.wikipedia.org/wiki/Atmospheric_water_generator)
 - 🔗 [Dew Point — Wikipedia](https://en.wikipedia.org/wiki/Dew_point)
+- 🔗 [LinkedIn- Huda Usman](https://www.linkedin.com/in/hudausman010/)
 
 ---
 
@@ -228,11 +227,10 @@ atmospheric-water-generator/
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:00b4d8,100:0a0f1e&height=80&section=footer" width="100%"/>
 
-### 🙋‍♀️ Connect with Me
 
-Developed by **Huda Usman**
+Developed by **Muhammad Harris*
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Huda%20Usman-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hudausman010)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-muhammad-harris-ba2836424?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/muhammad-harris-ba2836424)
 
 <br/>
 
