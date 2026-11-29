@@ -230,7 +230,7 @@ atmospheric-water-generator/
 
 Developed by **Muhammad Harris*
 
-[![LinkedIn](https://www.linkedin.com/in/muhammad-harris-ba2836424/)
+[LinkedIn ](https://www.linkedin.com/in/muhammad-harris-ba2836424/)
 
 <br/>
 
